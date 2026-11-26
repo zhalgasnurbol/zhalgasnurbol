@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Nurbol Zhalgas</title>
+  <desc id="desc">AI product engineer and startup founder. A floor plan, a radar display, and a chess move illustrate three projects.</desc>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334744"/></pattern>
+    <style>
+      .trace { stroke-dasharray: 1; animation: draw 3s ease-out both; }
+      .sweep { transform-origin: 766px 136px; animation: sweep 4s ease-in-out both; }
+      @keyframes draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+      @keyframes sweep { from { transform: rotate(-160deg) } to { transform: rotate(0deg) } }
+      @media (prefers-reduced-motion: reduce) { .trace, .sweep { animation: none } }
+    </style>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="#102526"/>
+  <rect x="528" y="12" width="458" height="236" fill="url(#grid)"/>
+  <path d="M42 55h48" stroke="#ffad7c" stroke-width="5"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="40" y="143" font-size="66" font-weight="700" letter-spacing="-3" fill="#fff7ea">Nurbol Zhalgas</text>
+    <text x="44" y="190" font-size="23" fill="#bbd6cb">AI product engineer &amp; startup founder</text>
+  </g>
+  <g fill="none" stroke="#6a8982" stroke-width="1.4">
+    <path d="M547 76h122v122H547z M547 108h122 M580 76v122 M547 168h122"/>
+    <circle cx="766" cy="136" r="52"/><circle cx="766" cy="136" r="34"/><circle cx="766" cy="136" r="16"/>
+    <path d="M706 136h120m-60-59v119 M866 88h96v96h-96z M898 88v96m32-96v96m-64-64h96m-96 32h96"/>
+  </g>
+  <g fill="none" stroke="#ffad7c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path class="trace" pathLength="1" d="M561 182v-93h92v63h-38v30h-36"/>
+    <path class="sweep" d="M766 136l38-33"/>
+    <path class="trace" pathLength="1" d="M882 168h64v-32"/>
+  </g>
+  <g fill="#a9f0ce"><circle cx="804" cy="103" r="5"/><circle cx="746" cy="153" r="3.5"/><circle cx="946" cy="136" r="6"/></g>
+</svg>
