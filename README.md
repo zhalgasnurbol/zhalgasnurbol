@@ -1,46 +1,36 @@
-![Nurbol Zhalgas — AI product engineer and startup founder](assets/studio.svg)
+![Terminal showing the name Nurbol Zhalgas](assets/terminal.svg)
 
-I’m **Nurbol**, an AI product engineer and startup founder. I build across disciplines. Some projects start with a problem on my own Mac. Others start with a question a team needs to answer, like whether to sign a lease or which invoice a payment belongs to. I design the interface, build the software, and work through those details myself.
+I'm **Nurbol Zhalgas**, an AI product engineer and startup founder. I build Mac apps, AI tools, and software for small teams. I also edit videos and make short films with AI.
 
-## Selected projects
+## Featured projects
 
-| Project | What I built |
-| :--- | :--- |
-| **Opportunity Radar** | A feed that turns scattered startup announcements into event cards with dates and registration links. Founders can browse it on Mac or in Telegram. |
-| **Vitrina** | A native Mac app for finding, installing, and updating software. It checks the downloaded package and its developer signature before installation. |
-| **ProctorLab** | An exam platform demo that puts browser and camera observations on a timeline, so a reviewer can examine the context and record a decision. |
-| **LaunchLens** | A workspace demo for restaurant teams comparing new locations. It brings the lease documents, opening budget, and approval decision into one place. |
+- **Opportunity Radar** collects startup events in one feed. I can check dates and find registration links on my Mac or in Telegram.
+- **Vitrina** installs and updates Mac apps. It checks the developer’s signature before installing a download.
+- **ProctorLab** is an online exam demo. Reviewers can replay the sequence of camera and browser events when they check an exam.
+- **LaunchLens** helps restaurant teams compare locations before signing a lease. The demo puts rent, opening costs, and lease documents side by side.
 
 ## More projects
 
-**AI and developer tools**
-
-- **Agent Workbench** turns a development goal into an editable plan, then hands approved tasks to Codex or Claude.
-- **Lumen** keeps a Mac awake while an AI agent is working and shows why it is holding or releasing sleep.
-- **Buildlode** lets independent developers find and compare AI models, APIs, and MCP servers, then save them into personal toolkits.
-- **VIBE** is a mobile-first practice app for learning to write clearer prompts, catch bugs in AI-generated code, and ship small projects.
-
-**Business and operations**
-
-- **WhatsApp CRM Assistant** drafts replies to incoming customer messages using the business profile and recent conversation.
-- **Interview Ops** helps coordinators schedule interviews across time zones, spot conflicts, and keep track of follow-ups.
-- **Export Billing Orchestrator** matches bank statement entries to invoices and gives a reviewer a queue of exceptions to resolve. The MVP uses synthetic data.
-- **Qadam Launch** guides founders through a 14-day sprint to test one assumption with prospective buyers before deciding what to build.
-- **Creator Commerce OS** is a prototype that models how a paid Telegram community could connect a verified payment to membership access.
-- **Salyq Kompas** is a research concept exploring how entrepreneurs in Kazakhstan could track their proximity to the VAT registration threshold.
-
-**Personal software, games, and learning**
-
-- **Personal App** brings my calendar, reminders, quick notes, and startup opportunity feed together on Mac and in Telegram.
-- **Knightline** pairs a local chess arena powered by Stockfish with a Safari extension for position analysis.
-- **WanderLearn** helps travelers explore a country’s culture, history, and language through a mobile guide and quizzes.
-- **CultureBridge** is a multilingual landing page for an educational concept about cultures, languages, beliefs, and history.
-
-I also edit video and make AI-assisted shorts, from selecting footage and cutting to music to mixing dialogue, animating graphics, and timing subtitles.
+| Project | What it does |
+| --- | --- |
+| **Agent Workbench** | I write a plan, edit the steps, and send them to Codex or Claude. |
+| **Lumen** | Keeps my Mac awake while a coding agent is working. |
+| **Buildlode** | A searchable catalog of AI tools, models, and APIs for developers. |
+| **VIBE** | Short lessons on writing prompts, spotting bugs, and shipping small projects. |
+| **WhatsApp CRM Assistant** | Drafts replies to customers using the business profile and recent messages. |
+| **Interview Ops** | Schedules interviews across time zones and keeps questions and follow-ups together. |
+| **Export Billing Orchestrator** | Matches payments to invoices and flags entries for review. The demo uses sample data. |
+| **Qadam Launch** | A 14-day workbook for founders to test a business idea with potential buyers. |
+| **Creator Commerce OS** | A prototype for managing paid memberships in Telegram communities. |
+| **Salyq Kompas** | A research project on helping business owners in Kazakhstan track when they need to register for VAT. |
+| **Personal App** | My calendar, notes, reminders, and startup event feed on Mac and Telegram. |
+| **Knightline** | A chess app for playing against Stockfish, with a Safari extension for analyzing positions. |
+| **WanderLearn** | A mobile travel guide with short lessons and quizzes about each country. |
+| **CultureBridge** | A multilingual landing page for a project about culture, language, and history. |
 
 ## Tech stack
 
-| Area | Technologies I’ve used across these projects |
+| Area | Tools I use |
 | :--- | :--- |
 | Languages | TypeScript, JavaScript, Swift, SQL, HTML, CSS |
 | Web and mobile | React, Next.js, Vite, React Native, Expo, SwiftUI, AppKit, Safari Web Extensions |
