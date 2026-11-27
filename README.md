@@ -1,19 +1,24 @@
-![Terminal showing the name Nurbol Zhalgas](assets/terminal.svg)
+# Nurbol Zhalgas
 
-I'm **Nurbol Zhalgas**, an AI product engineer and startup founder. I build Mac apps, AI tools, and software for small teams. I also edit videos and make short films with AI.
+**AI product engineer and startup founder**
 
-## Featured projects
+I build Mac apps, AI tools, and software for small teams. I use Opportunity Radar to find startup events and Lumen to keep my Mac awake while a coding agent finishes a job. I also edit videos and make AI-assisted shorts.
 
-- **Opportunity Radar** collects startup events in one feed. I can check dates and find registration links on my Mac or in Telegram.
-- **Vitrina** installs and updates Mac apps. It checks the developer’s signature before installing a download.
-- **ProctorLab** is an online exam demo. Reviewers can replay the sequence of camera and browser events when they check an exam.
-- **LaunchLens** helps restaurant teams compare locations before signing a lease. The demo puts rent, opening costs, and lease documents side by side.
+## Selected work
 
-## More projects
+| Project | What I built |
+| --- | --- |
+| **Opportunity Radar** | A Mac and Telegram feed for startup events. Each listing has a date and a registration link. |
+| **Vitrina** | A Mac app that finds, installs, and updates software. It checks the developer’s signature before installation. |
+| **ProctorLab** | An online exam demo. Reviewers can see camera and browser events alongside a student’s results. |
+| **LaunchLens** | A demo for restaurant teams choosing a new location. It brings lease documents and opening costs into the same workspace. |
+
+<details>
+<summary><strong>Browse 14 more projects</strong></summary>
 
 | Project | What it does |
 | --- | --- |
-| **Agent Workbench** | I write a plan, edit the steps, and send them to Codex or Claude. |
+| **Agent Workbench** | A local planner for splitting a coding task into steps and sending them to Codex or Claude. |
 | **Lumen** | Keeps my Mac awake while a coding agent is working. |
 | **Buildlode** | A searchable catalog of AI tools, models, and APIs for developers. |
 | **VIBE** | Short lessons on writing prompts, spotting bugs, and shipping small projects. |
@@ -28,7 +33,14 @@ I'm **Nurbol Zhalgas**, an AI product engineer and startup founder. I build Mac 
 | **WanderLearn** | A mobile travel guide with short lessons and quizzes about each country. |
 | **CultureBridge** | A multilingual landing page for a project about culture, language, and history. |
 
+</details>
+
 ## Tech stack
+
+![My stack includes TypeScript, React, Swift, SwiftUI, MediaPipe, ONNX Runtime, PostgreSQL, and SQLite.](assets/stack.svg)
+
+<details>
+<summary><strong>Full stack by category</strong></summary>
 
 | Area | Tools I use |
 | :--- | :--- |
@@ -41,3 +53,5 @@ I'm **Nurbol Zhalgas**, an AI product engineer and startup founder. I build Mac 
 | Native and browser systems | Swift Package Manager, IOKit, CryptoKit, Keychain, JavaScriptCore, Web Workers, WebAssembly, Web Audio, WebAuthn |
 | Graphics and interaction | Three.js, React Three Fiber, Motion, anime.js, Lenis, SVG |
 | Specialized tools | Stockfish, UCI, chess.js, SurveyJS, ExcelJS, decimal.js, esbuild, Homebrew Cask API |
+
+</details>
