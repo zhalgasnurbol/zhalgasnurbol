@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="38" viewBox="0 0 510 38" role="img" aria-labelledby="title">
+  <title id="title">const platforms = ["macOS", "Web", "Telegram"];</title>
+  <style>
+    .code { fill: #4338a0 }
+    .value { fill: #09675e }
+    .key { fill: #9d3973 }
+    .cursor { fill: #09675e; animation: move 1.6s steps(47,end) .1s backwards }
+    .window { animation: reveal 1.6s steps(47,end) .1s backwards }
+    @keyframes reveal { from { width: 0 } to { width: 470px } }
+    @keyframes move { from { transform: translateX(-470px) } to { transform: translateX(0) } }
+    @media (prefers-color-scheme: dark) {
+      .code { fill: #c4b5fd } .key { fill: #f3a8ce } .value, .cursor { fill: #78dac6 }
+    }
+    @media (prefers-reduced-motion: reduce) { .cursor, .window { animation: none } }
+  </style>
+  <defs><clipPath id="typed"><rect class="window" width="470" height="38"/></clipPath></defs>
+  <g transform="translate(18)">
+    <text class="code" clip-path="url(#typed)" x="0" y="25" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan class="key">const</tspan> platforms = [<tspan class="value">"macOS"</tspan>, <tspan class="value">"Web"</tspan>, <tspan class="value">"Telegram"</tspan>];</text>
+    <rect class="cursor" x="471" y="10" width="2" height="19" rx="1"/>
+  </g>
+</svg>
